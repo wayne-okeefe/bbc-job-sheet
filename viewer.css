@@ -1,0 +1,28 @@
+:root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #21352d; background: #f7f7f0; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+[hidden] { display: none !important; }
+#gate { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 22px; }
+.card { width: min(100%, 430px); background: #fffefa; border: 1px solid #d7ddcf; border-radius: 16px; padding: clamp(24px,6vw,40px); box-shadow: 0 10px 30px #233d2e09; }
+.mark { display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 10px; background: #21483b; color: white; }
+.mark svg { width: 33px; }
+h1 { font-size: clamp(32px,7vw,40px); letter-spacing: -.045em; line-height: 1.12; margin: 23px 0 8px; }
+.card p { font-size: 16px; line-height: 1.45; color: #536456; margin: 0; }
+form { margin-top: 24px; }
+label { display: block; font-size: 14px; font-weight: 650; margin-bottom: 7px; }
+input,button { font: inherit; }
+button { cursor: pointer; }
+.entry { display: flex; align-items: center; border: 1px solid #a5b4a4; border-radius: 7px; background: white; }
+.entry:focus-within { outline: 2px solid #35634d; outline-offset: 2px; }
+input { min-width: 0; flex: 1; border: 0; background: transparent; font-size: 17px; padding: 12px; color: #152b21; outline: none; }
+#show,#lock { min-height: 42px; border: 0; background: transparent; color: #244d3b; font-size: 14px; font-weight: 650; padding: 7px 12px; }
+#open { width: 100%; min-height: 45px; border: 0; border-radius: 7px; background: #21483b; color: white; font-weight: 650; margin-top: 15px; }
+#open:disabled { opacity: .7; cursor: progress; }
+button:focus-visible { outline: 2px solid #b18726; outline-offset: 3px; }
+.card #message:not(:empty) { margin-top: 14px; font-size: 14px; }
+body:has(#workspace:not([hidden])) { overflow: hidden; }
+#workspace { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; padding: 0 max(15px,calc((100% - 1200px) / 2)); background: #e8ede2; border-bottom: 1px solid #d0dacd; font-size: 13px; color: #364e40; }
+#frame-slot { flex: 1; min-height: 0; }
+iframe { display: block; height: 100%; width: 100%; border: 0; }
+@media print { .toolbar, #gate { display: none; } }

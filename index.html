@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#21483b">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./viewer.css">
+  <title>BBC job sheet</title>
+</head>
+<body>
+  <main id="gate">
+    <section class="card" aria-labelledby="title">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15 16 5l12 10M8 14v12h16V14"/><path stroke="#e8cb79" d="m12 18 3 3 6-7"/></svg></span>
+      <h1 id="title">BBC job sheet</h1>
+      <p>Enter the six words Wayne shared with you.</p>
+      <form id="unlock">
+        <label for="code">Team passphrase</label>
+        <div class="entry"><input id="code" type="password" required autocomplete="off" autocapitalize="none" spellcheck="false"><button id="show" type="button" aria-pressed="false">Show</button></div>
+        <button id="open" type="submit">Open job sheet</button>
+        <p id="message" role="status" aria-live="polite"></p>
+      </form>
+      <noscript>Enable JavaScript to unlock the job sheet on this device.</noscript>
+    </section>
+  </main>
+  <div id="workspace" hidden>
+    <div class="toolbar"><span>Private job sheet</span><button type="button" id="lock">Lock sheet</button></div>
+    <div id="frame-slot"></div>
+  </div>
+  <script type="module" src="./viewer.js"></script>
+</body>
+</html>
